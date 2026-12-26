@@ -165,5 +165,9 @@ old plugin has to be removed by hand.
 - Agora's RTM SDK is downloaded by `build.cmd` and is not part of this repository. It has its own license; check it before
   sharing a built package.
 
+## License
+
+[MIT](LICENSE). It covers the code in this repository, not Agora's SDK or Elegoo's pages.
+
 This is an unofficial project, not affiliated with Elegoo, OrcaSlicer or Agora. It can move, heat and start your printer:
 use it at your own risk.
