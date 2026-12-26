@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ElegooCloudBridge"
+version = "0.1.0"
+description = "See, control and print to an Elegoo Centauri Carbon 2 from the Device tab, through Elegoo's cloud: no LAN Only mode, no ElegooSlicer."
+requires-python = ">=3.12"

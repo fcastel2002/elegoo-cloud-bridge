@@ -1,0 +1,5 @@
+__pycache__/
+/build/
+/dist/
+# Agora's SDK has its own license. scripts/build.py downloads it and checks its hash.
+/src/elegoo_cloud_bridge/web/agora-rtm.js
